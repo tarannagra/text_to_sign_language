@@ -1,0 +1,17 @@
+# Taran Nagra's 6001CEM .gitignore file 
+
+# Ignoring all .vscode local changes.
+.vscode/
+
+# Ignoring local environment
+venv/
+.venv/
+
+# Dataset
+asl_dataset/
+asl_classifier.pth
+2.jpg
+
+# Python
+__pycache__/
+test.py

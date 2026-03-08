@@ -1,0 +1,4 @@
+rich # for colourised logging output
+opencv-python
+matplotlib
+scikit-learn
